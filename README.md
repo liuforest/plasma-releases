@@ -1,13 +1,13 @@
-# Plasma
+# Plasma is now Spectrin
 
-A fast native macOS Markdown reader and scratchpad. This repository holds the downloads.
+This app goes on as **Spectrin**. The downloads are in [spectrin-releases](https://github.com/liuforest/spectrin-releases).
 
-Plasma needs macOS 15 or later on Apple silicon. To install it, run this in Terminal:
+Plasma does not update to Spectrin by itself, because macOS sees another app. To install it, run this in Terminal:
 
 ```sh
-curl -fsSL https://github.com/liuforest/plasma-releases/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/liuforest/spectrin-releases/releases/latest/download/install.sh | sh
 ```
 
-New versions download in the background and install when you choose **Update**. Run the same command to reinstall. To remove Plasma, move it to the Trash; your notes stay in `~/Library/Application Support/Plasma`.
+Plasma keeps its notes in `~/Library/Application Support/Plasma`. Spectrin looks for them in `~/Library/Application Support/Spectrin`. To take them along, quit both apps, make a backup and copy the folder under the new name before you start Spectrin for the first time.
 
-Use the command, not the zip on the release page. Plasma has no Apple Developer ID, so macOS blocks a copy that a browser downloaded.
+The versions of Plasma up to 0.146.0 stay here. There will be no new ones.
